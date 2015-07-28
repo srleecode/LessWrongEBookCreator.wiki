@@ -74,7 +74,7 @@ Add a description of the issue to the issues in this github
 ***
 
 **What does “Parent comment not included” mean?**
-An example is when you have I have Include children comments >= threshold set and threshold at 5. If you had the below comments 1 and 3 would be selected. However, comment 2 would not be shown. When you include children comments there is normally a link to parent comment. However, the parent for comment 2 is not included as its score was less than the threshold. Hence, parent comment below threshold indicates that the parent comment was not included. If you do want to include comment 2, then you should recreate the book with the include children option selected.
+An example is when you have Include children comments >= threshold set and threshold at 5. If you had the below comments 1 and 3 would be selected. However, comment 2 would not be shown. When you include children comments there is normally a link to parent comment. However, the parent for comment 2 is not included as its score was less than the threshold. Hence, parent comment below threshold indicates that the parent comment was not included. If you do want to include comment 2, then you should recreate the book with the include children option selected.
 * 
     * Comment 1 7 points
         * Comment2 3 points
