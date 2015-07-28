@@ -38,10 +38,10 @@ Descriptions of each of the configurable options are below:
 ***
 
 **What sites can this tool pull posts from**
-* http://lesswrong.com,
-* http://wiki.lesswrong.com,
-* http://www.yudkowsky.net and 
-* http://www.overcomingbias.com/
+* http://lesswrong.com
+* http://wiki.lesswrong.com
+* http://www.yudkowsky.net  
+* http://www.overcomingbias.com
 
 ***
 
