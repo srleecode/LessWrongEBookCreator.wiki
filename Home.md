@@ -79,10 +79,13 @@ An example is when you have Include children comments >= threshold set and thres
     * Comment 1 7 points
         * Comment2 3 points
             * Comment 3 5 points
+
 ***
 
 **Can I just download the jar**
 Download the tool from this [dropbox link](https://www.dropbox.com/sh/lfwsh0o5m88ojt1/AADUPo52N0uu80-TcJgDRO0wa?dl=0). Copy the jar and the lib folder and then run.
+
+***
 
 **How can I run the project myself**
 Download the jars in the lib folder in this [dropbox link](https://www.dropbox.com/sh/lfwsh0o5m88ojt1/AADUPo52N0uu80-TcJgDRO0wa?dl=0) use the code in this github and jars in your favorite IDE and run.
